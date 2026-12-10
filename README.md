@@ -3,8 +3,8 @@
 Structured topic-by-topic Data Structures and Algorithms solutions with separate problem statements (Question.md) and implementations in **C**, **Java**, and **Python**.
 
 ### Progress Summary
-* **Total Problems:** 33
-* **Java Solutions:** 24 | **Python Solutions:** 9 | **C Solutions:** 1
+* **Total Problems:** 34
+* **Java Solutions:** 24 | **Python Solutions:** 10 | **C Solutions:** 1
 
 ---
 
@@ -39,6 +39,7 @@ Structured topic-by-topic Data Structures and Algorithms solutions with separate
 | 2 | **Sort Colors (LC-75)** | [View](3.%20Two_Pointers_and_Sorting/2.%20Sort%20Colors%20%28LC-75%29/Question.md) | — | [✅](3.%20Two_Pointers_and_Sorting/2.%20Sort%20Colors%20%28LC-75%29/solution.java) | — |
 | 3 | **Merge Sorted Array (LC-88)** | [View](3.%20Two_Pointers_and_Sorting/3.%20Merge%20Sorted%20Array%20%28LC-88%29/Question.md) | — | — | [✅](3.%20Two_Pointers_and_Sorting/3.%20Merge%20Sorted%20Array%20%28LC-88%29/solution.py) |
 | 4 | **Two Sum II (LC-167)** | [View](3.%20Two_Pointers_and_Sorting/4.%20Two%20Sum%20II%20%28LC-167%29/Question.md) | — | [✅](3.%20Two_Pointers_and_Sorting/4.%20Two%20Sum%20II%20%28LC-167%29/solution.java) | — |
+| 5 | **Trapping Rain Water (LC-42)** | [View](3.%20Two_Pointers_and_Sorting/5.%20Trapping%20Rain%20Water%20%28LC-42%29/Question.md) | — | — | [✅](3.%20Two_Pointers_and_Sorting/5.%20Trapping%20Rain%20Water%20%28LC-42%29/solution.py) |
 
 ## 4. Binary_Search
 
