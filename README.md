@@ -3,8 +3,8 @@
 Structured topic-by-topic Data Structures and Algorithms solutions with separate problem statements (Question.md) and implementations in **C**, **Java**, and **Python**.
 
 ### Progress Summary
-* **Total Problems:** 31
-* **Java Solutions:** 24 | **Python Solutions:** 7 | **C Solutions:** 1
+* **Total Problems:** 32
+* **Java Solutions:** 24 | **Python Solutions:** 8 | **C Solutions:** 1
 
 ---
 
@@ -28,6 +28,7 @@ Structured topic-by-topic Data Structures and Algorithms solutions with separate
 | 5 | **Missing Number (LC-268)** | [View](2.%20Arrays_and_Hashing/5.%20Missing%20Number%20%28LC-268%29/Question.md) | — | — | [✅](2.%20Arrays_and_Hashing/5.%20Missing%20Number%20%28LC-268%29/solution.py) |
 | 6 | **Intersection of Two Arrays (LC-349)** | [View](2.%20Arrays_and_Hashing/6.%20Intersection%20of%20Two%20Arrays%20%28LC-349%29/Question.md) | — | [✅](2.%20Arrays_and_Hashing/6.%20Intersection%20of%20Two%20Arrays%20%28LC-349%29/solution.java) | — |
 | 7 | **Third Maximum Number (LC-414)** | [View](2.%20Arrays_and_Hashing/7.%20Third%20Maximum%20Number%20%28LC-414%29/Question.md) | — | [✅](2.%20Arrays_and_Hashing/7.%20Third%20Maximum%20Number%20%28LC-414%29/solution.java) | — |
+| 8 | **First and Second Smallests (GFG)** | [View](2.%20Arrays_and_Hashing/8.%20First%20and%20Second%20Smallests%20%28GFG%29/Question.md) | — | — | [✅](2.%20Arrays_and_Hashing/8.%20First%20and%20Second%20Smallests%20%28GFG%29/solution.py) |
 
 ## 3. Two_Pointers_and_Sorting
 
