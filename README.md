@@ -4,7 +4,7 @@ Structured topic-by-topic Data Structures and Algorithms solutions with separate
 
 ### Progress Summary
 * **Total Problems:** 31
-* **Java Solutions:** 24 | **Python Solutions:** 6 | **C Solutions:** 1
+* **Java Solutions:** 24 | **Python Solutions:** 7 | **C Solutions:** 1
 
 ---
 
@@ -12,7 +12,7 @@ Structured topic-by-topic Data Structures and Algorithms solutions with separate
 
 | # | Problem | Question | C | Java | Python |
 | :---: | :--- | :---: | :---: | :---: | :---: |
-| 1 | **Palindrome Number (LC-9)** | [View](1.%20Basic_Maths_and_Bit_Manipulation/1.%20Palindrome%20Number%20%28LC-9%29/Question.md) | — | [✅](1.%20Basic_Maths_and_Bit_Manipulation/1.%20Palindrome%20Number%20%28LC-9%29/solution.java) | — |
+| 1 | **Palindrome Number (LC-9)** | [View](1.%20Basic_Maths_and_Bit_Manipulation/1.%20Palindrome%20Number%20%28LC-9%29/Question.md) | — | [✅](1.%20Basic_Maths_and_Bit_Manipulation/1.%20Palindrome%20Number%20%28LC-9%29/solution.java) | [✅](1.%20Basic_Maths_and_Bit_Manipulation/1.%20Palindrome%20Number%20%28LC-9%29/solution.py) |
 | 2 | **Reverse Integer (LC-7)** | [View](1.%20Basic_Maths_and_Bit_Manipulation/2.%20Reverse%20Integer%20%28LC-7%29/Question.md) | — | — | [✅](1.%20Basic_Maths_and_Bit_Manipulation/2.%20Reverse%20Integer%20%28LC-7%29/solution.py) |
 | 3 | **Power of Two (LC-231)** | [View](1.%20Basic_Maths_and_Bit_Manipulation/3.%20Power%20of%20Two%20%28LC-231%29/Question.md) | — | — | [✅](1.%20Basic_Maths_and_Bit_Manipulation/3.%20Power%20of%20Two%20%28LC-231%29/solution.py) |
 | 4 | **Add Two Integers (LC-2383)** | [View](1.%20Basic_Maths_and_Bit_Manipulation/4.%20Add%20Two%20Integers%20%28LC-2383%29/Question.md) | — | [✅](1.%20Basic_Maths_and_Bit_Manipulation/4.%20Add%20Two%20Integers%20%28LC-2383%29/solution.java) | — |
