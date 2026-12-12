@@ -1,6 +1,6 @@
 # NEW-DSA (Python)
 
-Python Data Structures & Algorithms solutions organized by topic with solve dates.
+Python Data Structures & Algorithms solutions organized by topic (**10 solved**).
 
 ## 1. Basic Maths & Bit Manipulation
 
@@ -26,4 +26,3 @@ Python Data Structures & Algorithms solutions organized by topic with solve date
 | 1 | 2026-12-10 | **3Sum (LC-15)** | LeetCode | [View](3.%20Two_Pointers_and_Sorting/1.%203Sum%20%28LC-15%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/1.%203Sum%20%28LC-15%29/solution.py) |
 | 2 | 2026-12-10 | **Merge Sorted Array (LC-88)** | LeetCode | [View](3.%20Two_Pointers_and_Sorting/3.%20Merge%20Sorted%20Array%20%28LC-88%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/3.%20Merge%20Sorted%20Array%20%28LC-88%29/solution.py) |
 | 3 | 2026-12-10 | **Trapping Rain Water (LC-42)** | LeetCode | [View](3.%20Two_Pointers_and_Sorting/5.%20Trapping%20Rain%20Water%20%28LC-42%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/5.%20Trapping%20Rain%20Water%20%28LC-42%29/solution.py) |
-
