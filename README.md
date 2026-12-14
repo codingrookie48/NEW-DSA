@@ -1,12 +1,12 @@
 # NEW-DSA (Python)
 
-Multi-platform Data Structures & Algorithms repository in Python (**10 total solved**).
+Multi-platform Data Structures & Algorithms repository in Python (**13 total solved**).
 
 ## Platforms
 
 | Platform | Problems Solved | Index |
 |---|---|---|
-| **LeetCode** | 9 | [Open LeetCode Index](./LeetCode/README.md) |
+| **LeetCode** | 12 | [Open LeetCode Index](./LeetCode/README.md) |
 | **GeeksforGeeks** | 1 | [Open GeeksforGeeks Index](./GeeksforGeeks/README.md) |
 | **Codeforces** | 0 | [Open Codeforces Index](./Codeforces/README.md) |
 | **CodeChef** | 0 | [Open CodeChef Index](./CodeChef/README.md) |

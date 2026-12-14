@@ -1,6 +1,6 @@
 # LeetCode Solutions (Python)
 
-Solved problems on **LeetCode** (**9 solved**). [← Back to Master Index](../README.md)
+Solved problems on **LeetCode** (**12 solved**). [← Back to Master Index](../README.md)
 
 ## 1. Basic Maths & Bit Manipulation
 
@@ -25,3 +25,6 @@ Solved problems on **LeetCode** (**9 solved**). [← Back to Master Index](../RE
 | 1 | 2026-12-10 | **3Sum (LC-15)** | [View](3.%20Two_Pointers_and_Sorting/1.%203Sum%20%28LC-15%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/1.%203Sum%20%28LC-15%29/solution.py) |
 | 2 | 2026-12-10 | **Merge Sorted Array (LC-88)** | [View](3.%20Two_Pointers_and_Sorting/3.%20Merge%20Sorted%20Array%20%28LC-88%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/3.%20Merge%20Sorted%20Array%20%28LC-88%29/solution.py) |
 | 3 | 2026-12-10 | **Trapping Rain Water (LC-42)** | [View](3.%20Two_Pointers_and_Sorting/5.%20Trapping%20Rain%20Water%20%28LC-42%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/5.%20Trapping%20Rain%20Water%20%28LC-42%29/solution.py) |
+| 4 | 2026-12-14 | **Rearrange Array Elements by Sign (LC-2149) (LC)** | [View](3.%20Two_Pointers_and_Sorting/6.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/6.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/solution.py) |
+| 5 | 2026-12-14 | **Rearrange Array Elements by Sign (LC-2149) (LC)** | [View](3.%20Two_Pointers_and_Sorting/7.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/7.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/solution.py) |
+| 6 | 2026-12-14 | **Rearrange Array Elements by Sign (LC-2149) (LC)** | [View](3.%20Two_Pointers_and_Sorting/8.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/8.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/solution.py) |
