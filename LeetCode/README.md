@@ -1,6 +1,6 @@
 # LeetCode Solutions (Python)
 
-Solved problems on **LeetCode** (**12 solved**). [← Back to Master Index](../README.md)
+Solved problems on **LeetCode** (**13 solved**). [← Back to Master Index](../README.md)
 
 ## 1. Basic Maths & Bit Manipulation
 
@@ -17,6 +17,7 @@ Solved problems on **LeetCode** (**12 solved**). [← Back to Master Index](../R
 | 1 | 2026-12-10 | **Majority Element (LC-169)** | [View](2.%20Arrays_and_Hashing/4.%20Majority%20Element%20%28LC-169%29/Question.md) | [✅](2.%20Arrays_and_Hashing/4.%20Majority%20Element%20%28LC-169%29/solution.py) |
 | 2 | 2026-12-10 | **Missing Number (LC-268)** | [View](2.%20Arrays_and_Hashing/5.%20Missing%20Number%20%28LC-268%29/Question.md) | [✅](2.%20Arrays_and_Hashing/5.%20Missing%20Number%20%28LC-268%29/solution.py) |
 | 3 | 2026-12-10 | **Rotate Array (LC-189)** | [View](2.%20Arrays_and_Hashing/9.%20Rotate%20Array%20%28LC-189%29/Question.md) | [✅](2.%20Arrays_and_Hashing/9.%20Rotate%20Array%20%28LC-189%29/solution.py) |
+| 4 | 2026-12-14 | **Longest Consecutive Sequence (LC-128) (LC)** | [View](2.%20Arrays_and_Hashing/10.%20Longest%20Consecutive%20Sequence%20%28LC-128%29%20%28LC%29/Question.md) | [✅](2.%20Arrays_and_Hashing/10.%20Longest%20Consecutive%20Sequence%20%28LC-128%29%20%28LC%29/solution.py) |
 
 ## 3. Two Pointers & Sorting
 
