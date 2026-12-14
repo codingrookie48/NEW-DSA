@@ -1,6 +1,6 @@
 # LeetCode Solutions (Python)
 
-Solved problems on **LeetCode** (**13 solved**). [← Back to Master Index](../README.md)
+Solved problems on **LeetCode** (**14 solved**). [← Back to Master Index](../README.md)
 
 ## 1. Basic Maths & Bit Manipulation
 
@@ -29,3 +29,9 @@ Solved problems on **LeetCode** (**13 solved**). [← Back to Master Index](../R
 | 4 | 2026-12-14 | **Rearrange Array Elements by Sign (LC-2149) (LC)** | [View](3.%20Two_Pointers_and_Sorting/6.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/6.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/solution.py) |
 | 5 | 2026-12-14 | **Rearrange Array Elements by Sign (LC-2149) (LC)** | [View](3.%20Two_Pointers_and_Sorting/7.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/7.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/solution.py) |
 | 6 | 2026-12-14 | **Rearrange Array Elements by Sign (LC-2149) (LC)** | [View](3.%20Two_Pointers_and_Sorting/8.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/Question.md) | [✅](3.%20Two_Pointers_and_Sorting/8.%20Rearrange%20Array%20Elements%20by%20Sign%20%28LC-2149%29%20%28LC%29/solution.py) |
+
+## 5. Matrices 2D Arrays
+
+| # | Date Solved | Problem | Question | Python |
+|---|---|---|---|---|
+| 1 | 2026-12-14 | **Spiral Matrix (LC-54) (LC)** | [View](5.%20Matrices_2D_Arrays/1.%20Spiral%20Matrix%20%28LC-54%29%20%28LC%29/Question.md) | [✅](5.%20Matrices_2D_Arrays/1.%20Spiral%20Matrix%20%28LC-54%29%20%28LC%29/solution.py) |
